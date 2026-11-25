@@ -1,0 +1,11 @@
+<dialog class="console" id="console" closedby="any" aria-labelledby="console-title">
+  <div class="console-bar" id="console-bar">
+    <span id="console-title">console — {{handle}}@{{host}}</span>
+    <button type="button" class="console-close" aria-label="Close console">✕</button>
+  </div>
+  <div class="console-log" id="cmd-out" role="log" aria-live="polite"></div>
+  <div class="console-line">
+    <label for="cmd-input">]</label>
+    <input id="cmd-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="type help" autofocus>
+  </div>
+</dialog>

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#1e1e2e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eff1f5" media="(prefers-color-scheme: light)">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+{{{meta}}}<link rel="icon" href="{{prefix}}assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="{{prefix}}css/style.css">
+{{{headScripts}}}</head>
+<body{{{bodyAttrs}}}>
+<a class="skip" href="#main">Skip to content</a>
+{{{body}}}
+{{{scripts}}}</body>
+</html>

@@ -1,0 +1,57 @@
+<div class="tmux" id="tmux">
+
+  <main class="panes" id="main">
+
+    <section class="win active" id="win-0" role="tabpanel" aria-labelledby="pt-0" tabindex="-1">
+      <h2 class="ptitle" id="pt-0">0 fastfetch</h2>
+      <div class="pbody"><div class="ff">
+        <pre class="logo" aria-hidden="true">{{logo}}</pre>
+        <div class="ff-info">
+          <div class="hostline">
+            <h1 class="host"><span class="u">{{handle}}</span><span class="at">@</span><span class="u">{{host}}</span><span class="cursor" aria-hidden="true"></span></h1>
+            <div class="palette" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i><i class="s7"></i><i class="s8"></i></div>
+          </div>
+          <dl class="fetch">
+{{{fetchRows}}}
+          </dl>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="win" id="win-1" role="tabpanel" aria-labelledby="pt-1" tabindex="-1">
+      <h2 class="ptitle" id="pt-1">1 btop</h2>
+      <div class="pbody"><table class="procs">
+        <thead>
+          <tr><th>state</th><th class="opt">since</th><th>program</th><th class="opt">user</th><th>uptime</th></tr>
+        </thead>
+        <tbody>
+{{{procRows}}}
+        </tbody>
+      </table></div>
+    </section>
+
+  </main>
+
+  <nav class="keys" aria-label="Start here">
+{{{keys}}}
+  </nav>
+
+  <div class="termbar" id="quick" hidden>
+    <div class="prompt">
+      <label for="quick-input">visitor@portfolio:~$</label>
+      <input id="quick-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="type cv, email, help... or press ~ for the console">
+    </div>
+  </div>
+
+  <div class="statusbar" data-js hidden>
+    <div class="statusbar-in" role="tablist" aria-label="tmux panes">
+      <span class="sess">[portfolio]</span>
+      <button type="button" role="tab" id="tab-0" aria-controls="win-0" aria-selected="true" data-win="0">0:fastfetch*</button>
+      <button type="button" role="tab" id="tab-1" aria-controls="win-1" aria-selected="false" tabindex="-1" data-win="1">1:btop-</button>
+      <span class="grow"></span>
+      <span class="right"><span class="who">visitor@portfolio</span> <time id="clock"></time></span>
+    </div>
+  </div>
+
+</div>
+{{{console}}}

@@ -1,0 +1,84 @@
+<div class="shell">
+{{{rail}}}
+  <main id="main">
+
+    <div class="page" id="page-summary">
+      <section id="summary">
+        <h2>summary</h2>
+        <h1>{{{name}}}<span class="cursor" aria-hidden="true"></span></h1>
+        <p class="lede">{{{lede}}}</p>
+        <p class="status"><span class="ok" aria-hidden="true">●</span> {{{status}}}</p>
+        <p class="cta">
+{{{cta}}}
+        </p>
+        <p>{{{summaryRest}}}</p>
+        <dl class="meta">
+{{{metaRows}}}
+        </dl>
+      </section>
+      <p class="next-hint" aria-hidden="true">scroll for ~/education ↓</p>
+      <p class="prev-hint" aria-hidden="true">scroll up for ~/summary ↑</p>
+      <span class="gate" aria-hidden="true"></span>
+    </div>
+
+    <div class="page" id="page-background">
+      <section id="education">
+        <h2>education</h2>
+{{{education}}}
+      </section>
+      <section id="certifications">
+        <h2>certifications</h2>
+        <ul class="plainlist">
+{{{certs}}}
+        </ul>
+      </section>
+      <section id="skills">
+        <h2>skills</h2>
+        <dl class="skills">
+{{{skills}}}
+        </dl>
+      </section>
+      <p class="next-hint" aria-hidden="true">scroll for ~/experience ↓</p>
+      <p class="prev-hint" aria-hidden="true">scroll up for ~/education ↑</p>
+      <span class="gate" aria-hidden="true"></span>
+    </div>
+
+    <div class="page" id="page-experience">
+      <section id="experience">
+        <h2>experience</h2>
+{{{experience}}}
+      </section>
+      <p class="next-hint" aria-hidden="true">scroll for ~/projects ↓</p>
+      <p class="prev-hint" aria-hidden="true">scroll up for ~/experience ↑</p>
+      <span class="gate" aria-hidden="true"></span>
+    </div>
+
+    <div class="page" id="page-projects">
+      <section id="projects">
+        <h2>projects</h2>
+        <ul class="ls">
+{{{projectRows}}}
+        </ul>
+      </section>
+      <p class="next-hint" aria-hidden="true">scroll for ~/contact ↓</p>
+      <p class="prev-hint" aria-hidden="true">scroll up for ~/projects ↑</p>
+      <span class="gate" aria-hidden="true"></span>
+    </div>
+
+    <div class="page last" id="page-contact">
+      <section id="contact">
+        <h2>contact</h2>
+        <p>
+{{{contact}}}
+        </p>
+      </section>
+      <footer class="foot" id="guide">
+        <h2>how to use this site</h2>
+        <p>Scroll down page by page, or use the links on the left. The console is optional: press <kbd>~</kbd> (or <kbd>/</kbd>, or tap <code>&gt;_</code> on a phone) for the console and try <code>tree</code>, <code>/experience</code>, <code>cat filmetrics</code>, <code>cv</code> or <code>hack</code>. <code>help</code> lists the rest.</p>
+        <p><a href="index.html">landing page</a> · <a href="#summary">back to top</a></p>
+      </footer>
+    </div>
+
+  </main>
+</div>
+{{{dock}}}

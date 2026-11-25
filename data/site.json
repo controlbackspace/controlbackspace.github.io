@@ -1,0 +1,398 @@
+{
+  "site": {
+    "url": "https://controlbackspace.github.io",
+    "locale": "en"
+  },
+  "profile": {
+    "name": "Jake Anthony A. Lamac",
+    "handle": "jake",
+    "host": "portfolio",
+    "headline": "Cybersecurity & Networking",
+    "summary": [
+      "Computer science student at PUP, aspiring to work in cybersecurity and networking.",
+      "Cross-functional experience across cybersecurity, web development, database management and digital marketing: firewall telemetry and SIEM work, phishing-awareness simulations, self-hosted credential management, backend internships, and several years of building and securing websites."
+    ],
+    "targets": [
+      "SOC / Security Analyst (Tier 1)",
+      "Network Engineer / Administrator",
+      "Junior Penetration Tester"
+    ],
+    "interests": [
+      "Cybersecurity and ethical hacking",
+      "Red / blue / purple teaming",
+      "Home labs and setups",
+      "Sports"
+    ],
+    "focus": "Cybersecurity and networking",
+    "workingSince": "2022-01",
+    "location": "Metro Manila, Philippines",
+    "arrangement": "Onsite or hybrid",
+    "status": "Studying while working as a Cybersecurity Intern at KPMG. Available after graduation, August 2027."
+  },
+  "links": {
+    "email": "lamacjakeanthony@gmail.com",
+    "github": "https://github.com/controlbackspace",
+    "linkedin": "https://www.linkedin.com/in/jake-anthony-lamac-92a41924a/",
+    "resume": "assets/resume.pdf"
+  },
+  "certifications": [
+    "Cybersecurity: Cisco, Fortinet, ISC2"
+  ],
+  "education": [
+    {
+      "school": "Polytechnic University of the Philippines, Main",
+      "program": "BS Computer Science",
+      "short": "PUP",
+      "start": "2023-08",
+      "end": "2027-08",
+      "expected": true,
+      "details": []
+    },
+    {
+      "school": "Batasan Hills National High School",
+      "program": "ICT - Programming",
+      "start": "2017",
+      "end": "2023",
+      "details": [
+        "With High Honors",
+        "Best Research, TECHVOC Strand"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "kpmg",
+      "title": "Cybersecurity Intern",
+      "org": "KPMG",
+      "start": "2026-10",
+      "end": "present",
+      "bullets": []
+    },
+    {
+      "id": "filmetrics",
+      "title": "IT Intern",
+      "org": "Filmetrics Corporation",
+      "start": "2026-07",
+      "end": "2026-09",
+      "bullets": [
+        "Configured and automated infrastructure across Ubuntu virtual machines using Ansible YAML playbooks for package installation and UFW firewall hardening, managing remote sessions securely via PuTTY",
+        "Deployed Graylog (SIEM) with OpenSearch and custom pipelines to analyze firewall telemetry, orchestrated security awareness simulations via GoPhish behind an Nginx reverse proxy, and administered self-hosted credentials using Vaultwarden with TOTP/WebAuthn enforcement"
+      ]
+    },
+    {
+      "id": "flyrank-ai",
+      "title": "Backend AI Engineer Intern",
+      "org": "FlyRank AI",
+      "start": "2026-05",
+      "end": "2026-07",
+      "bullets": [
+        "Developed cross-platform mobile apps with JavaScript and React Native; streamlined API integration and debugging with Postman",
+        "Engineered Express backends protected by JWT authentication; optimized high-frequency data access with Memcache; managed relational schemas in DBeaver"
+      ]
+    },
+    {
+      "id": "incub8-space",
+      "title": "Java Backend Developer",
+      "org": "Incub8 Space",
+      "start": "2026-02",
+      "end": "2026-03",
+      "bullets": [
+        "Built scalable backends with Java and Spring Boot, using MVC patterns for maintainability and testability",
+        "Improved database efficiency and performance with caching layers and defensive programming",
+        "Managed Git workflows for continuous integration; resolved merge conflicts to keep the codebase stable"
+      ]
+    },
+    {
+      "id": "nivara",
+      "title": "Web Developer & Media Buyer",
+      "org": "Nivara E-Commerce",
+      "start": "2024-01",
+      "end": "2025-12",
+      "bullets": [
+        "Analyzed website and social media metrics and shipped targeted improvements: conversion rate +75%, online reach +80%",
+        "Developed and optimized responsive web platforms and data-driven social strategies, increasing engagement and lead generation"
+      ]
+    },
+    {
+      "id": "buildvalue",
+      "title": "Web Developer & Social Media Manager",
+      "org": "BuildValue Digitals",
+      "start": "2023-01",
+      "end": "2024-12",
+      "bullets": [
+        "Worked with marketing and sales to align content strategy and optimize visual assets against client KPIs",
+        "Managed the full lifecycle of web projects, including SSL certificates and secure authentication"
+      ]
+    },
+    {
+      "id": "sws",
+      "title": "Data Quality Control Staff",
+      "org": "Social Weather Stations",
+      "start": "2022-01",
+      "end": "2022-10",
+      "bullets": [
+        "Applied data-cleaning and research methods with a focus on data integrity and reliability of survey data"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "embedded-liveness-yolo-model",
+      "title": "Embedded Liveness YOLO Model",
+      "date": "2026-09",
+      "summary": "Phone app that checks whether a face is real or a spoof: takes a photo, sends it to a YOLOv8 service and draws REAL / FAKE boxes over every face.",
+      "tools": [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "YOLOv8",
+        "FastAPI"
+      ],
+      "repo": "https://github.com/controlbackspace/Embedded-Liveness-YOLO-Model",
+      "highlights": [
+        "Expo Go client (SDK 54): captures a photo with expo-camera and posts one JPEG per scan to a FastAPI backend (POST /v1/predict)",
+        "Backend runs a YOLOv8 anti-spoofing model and returns each face's label, confidence, bounding box and latency",
+        "The phone scales the boxes onto the preview and shows a green REAL or red FAKE badge; inference stays on the PC, not the phone"
+      ]
+    },
+    {
+      "id": "crud-app-memcache",
+      "title": "CRUD App with Memcache",
+      "date": "2026-07",
+      "summary": "Full-stack mobile and web CRUD app with authentication: register, log in, and manage a registry of people.",
+      "tools": [
+        "React Native (Expo)",
+        "Express.js",
+        "JavaScript",
+        "Memcache",
+        "Relational database"
+      ],
+      "repo": "https://github.com/controlbackspace/CRUD-App-Memcache",
+      "highlights": [
+        "Same app on web and Android emulator, with platform-aware API routing so one codebase reaches the backend on both",
+        "Automatic age calculation from the date of birth, and a custom dropdown modal that needs no extra dependency",
+        "Defensive delete flow: native Alert on mobile and a custom confirmation window on web to prevent accidental data loss"
+      ],
+      "images": [
+        {
+          "src": "assets/projects/crud-app-memcache/web-register.gif",
+          "alt": "Screen recording: registering a new user in the web app",
+          "w": 1845,
+          "h": 952
+        },
+        {
+          "src": "assets/projects/crud-app-memcache/web-login.gif",
+          "alt": "Screen recording: logging in to the web app",
+          "w": 1845,
+          "h": 952
+        },
+        {
+          "src": "assets/projects/crud-app-memcache/web-crud.gif",
+          "alt": "Screen recording: creating, editing and deleting people in the registry",
+          "w": 1845,
+          "h": 952
+        }
+      ]
+    },
+    {
+      "id": "security-lab",
+      "title": "Security Lab",
+      "summary": "SIEM, phishing-awareness simulation and self-hosted credential management, deployed on Ansible-hardened Ubuntu servers.",
+      "context": "Filmetrics Corporation, Jul – Sep 2026",
+      "tools": [
+        "Graylog",
+        "OpenSearch",
+        "Ansible",
+        "UFW",
+        "GoPhish",
+        "Nginx",
+        "Vaultwarden"
+      ],
+      "built": [
+        "Ubuntu virtual machines provisioned and hardened with Ansible YAML playbooks: package installation and UFW firewall rules applied the same way on every host, administered remotely over SSH (PuTTY)",
+        "Graylog SIEM backed by OpenSearch, with custom processing pipelines that parse and analyze firewall telemetry",
+        "GoPhish phishing-awareness simulations served behind an Nginx reverse proxy",
+        "Vaultwarden for self-hosted credential management, with TOTP and WebAuthn second factors enforced"
+      ],
+      "date": "2026-09",
+      "repo": null,
+      "internal": true
+    },
+    {
+      "id": "todo-web-app",
+      "title": "Todo Web App",
+      "date": "2026-01",
+      "summary": "Task manager on Java 21 and Spring Boot 3.4 with server-side interactivity from HTMX, modernised from a Spring Boot 1.2 codebase.",
+      "tools": [
+        "Java 21",
+        "Spring Boot",
+        "HTMX",
+        "Thymeleaf",
+        "Liquibase",
+        "H2",
+        "Bootstrap",
+        "Maven"
+      ],
+      "repo": "https://github.com/controlbackspace/todo-web-app",
+      "highlights": [
+        "Upgraded Spring Boot 1.2 to 3.4.1, including the full Jakarta EE migration for Java 21",
+        "Liquibase manages the todos table schema, so the database is versioned like code",
+        "HTMX swaps partial HTML fragments to give a single-page feel without custom JavaScript; completed tasks persist in a History column"
+      ],
+      "images": [
+        {
+          "src": "assets/projects/todo-web-app/demo.gif",
+          "alt": "Screen recording: adding a task and moving it to history",
+          "w": 1903,
+          "h": 872
+        }
+      ]
+    },
+    {
+      "id": "marikin-alert",
+      "title": "MarikinAlert",
+      "date": "2026-01",
+      "summary": "Disaster reporting for Marikina City that keeps working when the internet does not: residents report over a local Wi-Fi network and a triage engine ranks plain Taglish messages by urgency.",
+      "tools": [
+        "C#",
+        "ASP.NET Core MVC (.NET 8)",
+        "Entity Framework Core",
+        "SQLite",
+        "Razor",
+        "Bootstrap",
+        "JavaScript/AJAX",
+        "NUnit",
+        "Moq"
+      ],
+      "repo": "https://github.com/controlbackspace/MarikinAlert",
+      "problem": "Marikina's hotlines depend on a centralized telecom network. In a large flood, earthquake or fire, hundreds of simultaneous reports can congest or take down that network and leave the city disaster office without real-time situational awareness.",
+      "highlights": [
+        "Offline-first reporting: residents submit emergencies over a local Wi-Fi intranet, so reports still arrive when the city's internet backbone is down",
+        "Automated triage reads plain Taglish messages (for example \"sunog\" or \"naipit\") and maps keywords to an emergency category and a priority",
+        "Dispatch dashboard shows incoming reports color-coded by priority (red critical, yellow high), with a verify step before anything is relayed to BFP, PNP or MCDRRMO",
+        "Designed so every admin laptop is a node that mirrors reports to the others, avoiding a single point of failure; built with the repository pattern, dependency injection and NUnit/Moq tests"
+      ],
+      "images": [
+        {
+          "src": "assets/projects/marikin-alert/2.png",
+          "alt": "MarikinAlert resident reporting screen on desktop: optional name, callback number, location and an emergency message box with a Request Help button",
+          "w": 1802,
+          "h": 925
+        },
+        {
+          "src": "assets/projects/marikin-alert/1.png",
+          "alt": "The same reporting screen on a phone, with the prompt 'Describe the situation. AI will auto-triage.'",
+          "w": 945,
+          "h": 2048
+        }
+      ]
+    },
+    {
+      "id": "lumenid",
+      "title": "LumenID",
+      "date": "2026-03",
+      "summary": "Decentralized identity and verifiable-credential platform built for the Polkadot Solidity Hackathon 2026: issuers issue credentials, holders keep them in a vault, and anyone can verify them.",
+      "tools": [
+        "React",
+        "Node.js",
+        "Express",
+        "JWT",
+        "bcrypt",
+        "Verifiable Credentials"
+      ],
+      "repo": "https://github.com/Oumazshin/LumenID",
+      "demo": "https://lumen-id.vercel.app",
+      "role": "Contributor (team project)",
+      "highlights": [
+        "Three-party trust model: credential holders, issuers/verifiers (admins), and relying parties who verify without needing an account",
+        "Credential lifecycle (issue, accept, reject, revoke, verify) with did:lumen:* DID document resolution",
+        "Selective disclosure through time-bounded share links, plus a public verification portal",
+        "JWT login with bcrypt password hashing and role-based access control on frontend and backend; blockchain and IPFS hook points are in place for on-chain integration"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "languages",
+      "label": "languages",
+      "items": [
+        "PHP",
+        "C",
+        "Java",
+        "Python"
+      ]
+    },
+    {
+      "id": "web",
+      "label": "web",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Express",
+        "React Native",
+        "Spring Boot"
+      ]
+    },
+    {
+      "id": "databases",
+      "label": "databases",
+      "items": [
+        "MySQL",
+        "PostgreSQL",
+        "SQLite"
+      ]
+    },
+    {
+      "id": "security",
+      "label": "security",
+      "items": [
+        "Graylog (SIEM)",
+        "OpenSearch",
+        "GoPhish",
+        "Nginx reverse proxy",
+        "Vaultwarden",
+        "TOTP/WebAuthn",
+        "JWT",
+        "Firewall telemetry analysis"
+      ]
+    },
+    {
+      "id": "systems",
+      "label": "systems",
+      "items": [
+        "Ubuntu",
+        "Ansible",
+        "UFW",
+        "PuTTY"
+      ]
+    },
+    {
+      "id": "networking",
+      "label": "networking",
+      "items": [
+        "Cisco Packet Tracer"
+      ]
+    },
+    {
+      "id": "tooling",
+      "label": "tooling",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "DBeaver",
+        "Memcache"
+      ]
+    },
+    {
+      "id": "platforms",
+      "label": "platforms",
+      "items": [
+        "Kajabi",
+        "WordPress",
+        "Wix"
+      ]
+    }
+  ]
+}
