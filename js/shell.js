@@ -327,7 +327,7 @@
     }
     return { node, segs };
   };
-  // Every file/dir with its path, so "cat nivara" works from anywhere
+  // Every file/dir with its path, so "cat kpmg" works from anywhere
   const allNodes = (node = FS, segs = []) =>
     Object.entries(node.children || {}).flatMap(([n, c]) => [{ segs: [...segs, n], node: c }, ...allNodes(c, [...segs, n])]);
   // lenient lookup: "flyrank-ai" finds experience/flyrank-ai.txt

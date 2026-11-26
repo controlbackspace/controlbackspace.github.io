@@ -27,7 +27,7 @@
     "workingSince": "2022-01",
     "location": "Metro Manila, Philippines",
     "arrangement": "Onsite or hybrid",
-    "status": "Studying while working as a Cybersecurity Intern at KPMG. Available after graduation, August 2027."
+    "status": "Studying while working as a Technology Consulting Intern (Cybersecurity & Data Privacy) at KPMG. Available after graduation, August 2027."
   },
   "links": {
     "email": "lamacjakeanthony@gmail.com",
@@ -62,21 +62,27 @@
   "experience": [
     {
       "id": "kpmg",
-      "title": "Cybersecurity Intern",
-      "org": "KPMG",
+      "title": "Technology Consulting Intern, Cybersecurity & Data Privacy",
+      "org": "KPMG R.G. Manabat & Co.",
+      "location": "Makati City, Philippines",
       "start": "2026-10",
-      "end": "present",
-      "bullets": []
+      "end": "2027-02",
+      "bullets": [
+        "Support client VAPT engagements by running automated vulnerability scanning tools and generating raw scan reports.",
+        "Conduct walkthrough interviews and manual security checks; draft assessment reports and client meeting minutes.",
+        "Research emerging cyber threats, security standards, and local and international data privacy practices."
+      ]
     },
     {
       "id": "filmetrics",
       "title": "IT Intern",
       "org": "Filmetrics Corporation",
+      "location": "Quezon City, Philippines",
       "start": "2026-07",
       "end": "2026-09",
       "bullets": [
-        "Configured and automated infrastructure across Ubuntu virtual machines using Ansible YAML playbooks for package installation and UFW firewall hardening, managing remote sessions securely via PuTTY",
-        "Deployed Graylog (SIEM) with OpenSearch and custom pipelines to analyze firewall telemetry, orchestrated security awareness simulations via GoPhish behind an Nginx reverse proxy, and administered self-hosted credentials using Vaultwarden with TOTP/WebAuthn enforcement"
+        "Automated Ubuntu VM configuration and UFW firewall hardening with Ansible playbooks.",
+        "Deployed a Graylog SIEM with OpenSearch pipelines for firewall telemetry; ran GoPhish phishing simulations behind Nginx; enforced TOTP/WebAuthn MFA on self-hosted Vaultwarden."
       ]
     },
     {
@@ -86,42 +92,30 @@
       "start": "2026-05",
       "end": "2026-07",
       "bullets": [
-        "Developed cross-platform mobile apps with JavaScript and React Native; streamlined API integration and debugging with Postman",
-        "Engineered Express backends protected by JWT authentication; optimized high-frequency data access with Memcache; managed relational schemas in DBeaver"
+        "Built React Native mobile apps and Express.js backends secured with JWT authentication, using Memcached for high-frequency data access."
       ]
     },
     {
       "id": "incub8-space",
       "title": "Java Backend Developer",
       "org": "Incub8 Space",
+      "location": "Laguna, Philippines",
       "start": "2026-02",
       "end": "2026-03",
       "bullets": [
-        "Built scalable backends with Java and Spring Boot, using MVC patterns for maintainability and testability",
-        "Improved database efficiency and performance with caching layers and defensive programming",
-        "Managed Git workflows for continuous integration; resolved merge conflicts to keep the codebase stable"
+        "Engineered Java and Spring Boot backend services with MVC patterns, caching layers, and defensive programming; managed Git workflows for stable CI."
       ]
     },
     {
-      "id": "nivara",
-      "title": "Web Developer & Media Buyer",
-      "org": "Nivara E-Commerce",
-      "start": "2024-01",
+      "id": "blueshore",
+      "title": "Web Developer and Marketing Head (Media Buyer)",
+      "org": "Blueshore Business Growth Solution",
+      "location": "Manila, Philippines",
+      "start": "2023-01",
       "end": "2025-12",
       "bullets": [
-        "Analyzed website and social media metrics and shipped targeted improvements: conversion rate +75%, online reach +80%",
-        "Developed and optimized responsive web platforms and data-driven social strategies, increasing engagement and lead generation"
-      ]
-    },
-    {
-      "id": "buildvalue",
-      "title": "Web Developer & Social Media Manager",
-      "org": "BuildValue Digitals",
-      "start": "2023-01",
-      "end": "2024-12",
-      "bullets": [
-        "Worked with marketing and sales to align content strategy and optimize visual assets against client KPIs",
-        "Managed the full lifecycle of web projects, including SSL certificates and secure authentication"
+        "Analyzed web and social media metrics and implemented targeted improvements, raising conversion rates by 75% and online reach by 80%.",
+        "Delivered client web projects end to end, including SSL certificates and secure authentication, and ran data-driven paid social campaigns."
       ]
     },
     {
@@ -131,7 +125,7 @@
       "start": "2022-01",
       "end": "2022-10",
       "bullets": [
-        "Applied data-cleaning and research methods with a focus on data integrity and reliability of survey data"
+        "Cleaned and validated survey datasets to safeguard data integrity and reliability."
       ]
     }
   ],
@@ -164,7 +158,7 @@
         "React Native (Expo)",
         "Express.js",
         "JavaScript",
-        "Memcache",
+        "Memcached",
         "Relational database"
       ],
       "repo": "https://github.com/controlbackspace/CRUD-App-Memcache",
@@ -382,7 +376,7 @@
         "GitHub",
         "Postman",
         "DBeaver",
-        "Memcache"
+        "Memcached"
       ]
     },
     {

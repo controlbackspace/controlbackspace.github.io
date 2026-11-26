@@ -17,6 +17,8 @@ const write = (p, s) => { mkdirSync(dirname(join(ROOT, p)), { recursive: true })
 const exists = (p) => existsSync(join(ROOT, p));
 
 const D = JSON.parse(read("data/site.json"));
+const NOW_YM = new Date().toISOString().slice(0, 7);
+const isCurrent = (e) => e.end === "present" || e.end >= NOW_YM;
 const { profile: P, links: L } = D;
 D.projects.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)); // newest first
 
@@ -141,7 +143,7 @@ const bar = (m) => "█".repeat(Math.max(1, Math.round(m / 2)));
 const procRows = [
   `        <tr><td class="st run">running</td><td class="opt">${edu0.start}</td><td>${esc(edu0.program)}<span class="sub"> · ${esc(edu0.short)}</span></td><td class="opt">${esc(edu0.short)}</td><td>exp. ${edu0.end}</td></tr>`,
   ...D.experience.map((e) => {
-    const running = e.end === "present";
+    const running = isCurrent(e);
     const m = running ? null : months(e.start, e.end);
     return `        <tr><td class="st ${running ? "run" : "done"}">${running ? "running" : "done"}</td><td class="opt">${e.start}</td><td>${h(e.title)}<span class="sub"> · ${esc(e.org)}</span></td><td class="opt">${esc(e.org)}</td><td>${m ? `<span class="bar">${bar(m)}</span> ${m} mo` : "now"}</td></tr>`;
   }),
@@ -180,9 +182,9 @@ const education = D.education.map((e) =>
   xp(fmtRange(e.start, e.end, e.expected), `${esc(e.program)}${e.short ? `, ${esc(e.short)}` : ""}`, esc(e.school), e.details)).join("\n");
 const firstOpen = D.experience.findIndex((e) => e.bullets.length);
 const experience = D.experience.map((e, i) => {
-  const running = e.end === "present";
+  const running = isCurrent(e);
   const when = `${fmtRange(e.start, e.end)}${running ? "" : ` (${months(e.start, e.end)} mo)`}`;
-  const head = [`<span class="when">${when}</span>`, `<span class="ttl">${h(e.title)}</span>`, `<span class="org">${esc(e.org)}</span>`, `<span class="st ${running ? "run" : "done"}">${running ? "running" : "done"}</span>`].join(" ");
+  const head = [`<span class="when">${when}</span>`, `<span class="ttl">${h(e.title)}</span>`, `<span class="org">${esc(e.org)}${e.location ? `<small class="loc">${esc(e.location)}</small>` : ""}</span>`, `<span class="st ${running ? "run" : "done"}">${running ? "running" : "done"}</span>`].join(" ");
   if (!e.bullets.length) return `      <div class="job static" id="exp-${e.id}">
         <p class="jobhead">${head}</p>
       </div>`;
@@ -268,7 +270,7 @@ const welcome = [
 ];
 const guide = [
   "around the site:", cmdLine("tree", "every page, as a tree"), cmdLine("/experience", "my work history"),
-  cmdLine("cat <file>", "e.g. cat nivara"), cmdLine("cv", "download my CV"), cmdLine("hack", "hacker-typer mode"),
+  cmdLine("cat <file>", "e.g. cat kpmg"), cmdLine("cv", "download my CV"), cmdLine("hack", "hacker-typer mode"),
   cmdLine("nmap", "scan the open sections"),
   cmdLine("~", "open the console"),
   cmdLine("landing", "back to the landing page"),
@@ -287,7 +289,7 @@ const fs = dir({
   ]))),
   experience: dir(Object.fromEntries(D.experience.map((e) => [
     `${e.id}.txt`,
-    file([e.title, `${e.org}  |  ${fmtRange(e.start, e.end)}`, "", ...e.bullets.map((b) => `- ${b}`)], `${e.start} → ${e.end}`),
+    file([e.title, `${e.org}${e.location ? `, ${e.location}` : ""}  |  ${fmtRange(e.start, e.end)}`, "", ...e.bullets.map((b) => `- ${b}`)], `${e.start} → ${e.end}`),
   ]))),
   projects: dir(Object.fromEntries(D.projects.map((p) => [
     `${p.id}.txt`, file([p.title, p.summary, `tools: ${p.tools.join(", ")}`, ...(p.role ? [`role: ${p.role}`] : []), ...(p.repo ? [`repo: [[${shortUrl(p.repo)}|${p.repo}]]`] : p.private ? ["repo: private (details on request)"] : []), ...(p.demo ? [`demo: [[${shortUrl(p.demo)}|${p.demo}]]`] : []), "", `[[open project page|projects/${p.id}.html]]`]),
